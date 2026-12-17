@@ -22,7 +22,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 70e4e83a1ef63f6419194993043f6320, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0
+      value: 0.5
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 70e4e83a1ef63f6419194993043f6320, type: 3}
       propertyPath: m_LocalPosition.y
@@ -161,7 +161,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2590468904546663110, guid: ebd7292e888c84f05924605e51048072, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -0.7177
+      value: -0.231
       objectReference: {fileID: 0}
     - target: {fileID: 2590468904546663110, guid: ebd7292e888c84f05924605e51048072, type: 3}
       propertyPath: m_LocalPosition.y
@@ -169,7 +169,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2590468904546663110, guid: ebd7292e888c84f05924605e51048072, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -0.0021
+      value: 0.0039
       objectReference: {fileID: 0}
     - target: {fileID: 2996392715678626154, guid: ebd7292e888c84f05924605e51048072, type: 3}
       propertyPath: m_PredictedVisualsTransform
@@ -223,6 +223,18 @@ PrefabInstance:
       propertyPath: m_Renderer
       value: 
       objectReference: {fileID: 3761380958132241855}
+    - target: {fileID: 6357487835135480102, guid: ebd7292e888c84f05924605e51048072, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0.6175
+      objectReference: {fileID: 0}
+    - target: {fileID: 6357487835135480102, guid: ebd7292e888c84f05924605e51048072, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.3376
+      objectReference: {fileID: 0}
+    - target: {fileID: 6357487835135480102, guid: ebd7292e888c84f05924605e51048072, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.0012
+      objectReference: {fileID: 0}
     - target: {fileID: 7357653953804275573, guid: ebd7292e888c84f05924605e51048072, type: 3}
       propertyPath: m_MinScale
       value: 0.3
